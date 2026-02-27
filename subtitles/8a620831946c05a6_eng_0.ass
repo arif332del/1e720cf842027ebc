@@ -1,0 +1,18 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2.37,1.97,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:05:12.58,0:05:19.59,Default,,0,0,0,,{\an8}TOUGH
+Dialogue: 0,0:07:51.24,0:07:54.16,Default,,0,0,0,,MOTOBE-RYU JUJUTSU
+Dialogue: 0,0:14:29.64,0:14:34.48,Default,,0,0,0,,{\an8}YASUMUNE ABE (33 YEARS OLD)\NCIVIL SERVANT
+Dialogue: 0,0:14:43.78,0:14:50.79,Default,,0,0,0,,{\an8}TAKASHI YAMANE (41 YEARS OLD)\NSELF-EMPLOYED

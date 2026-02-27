@@ -1,0 +1,12 @@
+Video URL:
+https://arif332del.github.io/player/?list=https://raw.githubusercontent.com/arif332del/1e720cf842027ebc/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://arif332del.github.io/player/?list=https://raw.githubusercontent.com/arif332del/1e720cf842027ebc/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Subtitles:
+  - eng (Forced): https://user-images.lasyhost.tech/subtitles/62d0da389a20215f959e7c574298b1b1.ass
+  - eng (Subtitle 2): https://user-images.lasyhost.tech/subtitles/b01ae5a93e9bec034b473abab17d0892.ass
+  - eng (Subtitle 3): https://user-images.lasyhost.tech/subtitles/573d7ef09366701682c240bd2aa1f7e8.ass
+  - eng (SDH): https://user-images.lasyhost.tech/subtitles/1b342cb53bb2174a9358096778ac10b8.ass
+  - hin (Latin (Forced)): https://user-images.lasyhost.tech/subtitles/b069fb9c3a9665df9e2dba1000a56c47.ass
